@@ -1,0 +1,32 @@
+name: QueryTroll SQL review
+on:
+  pull_request:
+    paths: ['models/**', '.ci/manifest.json', 'dbt_project.yml', 'macros/**']
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the trusted gate and baseline
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out proposed models
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: project
+          persist-credentials: false
+      - name: Review changed models
+        uses: ./base/.ci/querytroll
+        with:
+          manifest: project/.ci/manifest.json
+          base-manifest: base/.ci/manifest.json
+          project: project
+          metadata: base/.ci/metadata.json
+          output: ${{ runner.temp }}/querytroll-${{ github.run_id }}-${{ github.run_attempt }}
+          mode: advisory

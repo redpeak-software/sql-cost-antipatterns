@@ -1,0 +1,12 @@
+{
+  "runs_per_day": 1,
+  "days_per_month": 30,
+  "tables": {
+    "raw.events": {"bytes": 8796093022208, "filtered_gb": 34.359738368, "partition_field": "event_date"},
+    "raw.audit_log": {"bytes": 2199023255552, "column_count": 64},
+    "raw.sessions": {"bytes": 1099511627776, "filtered_gb": 17.179869184, "partition_field": "started_at"},
+    "catalog.pages": {"bytes": 1073741824},
+    "staging.daily_inventory": {"bytes": 8589934592},
+    "mart.inventory": {"bytes": 4398046511104, "filtered_gb": 8.589934592, "partition_field": "snapshot_date"}
+  }
+}

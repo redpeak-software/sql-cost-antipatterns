@@ -1,0 +1,20 @@
+{
+  "usd_per_credit": 3,
+  "runs_per_day": 1,
+  "days_per_month": 30,
+  "default_warehouse": "transform_m",
+  "warehouses": {
+    "transform_m": {"size": "M", "gb_per_second": 10},
+    "batch_xl": {"size": "XL", "gb_per_second": 40},
+    "lookup_xs": {"size": "XS", "gb_per_second": 2}
+  },
+  "tables": {
+    "raw.events": {"gb": 9000, "filtered_gb": 100, "cluster_keys": ["received_at"]},
+    "raw.order_updates": {"gb": 3600, "filtered_gb": 120, "cluster_keys": ["updated_at"]},
+    "raw.page_views": {"gb": 7200, "filtered_gb": 240, "cluster_keys": ["view_date"]},
+    "raw.baskets": {"gb": 280},
+    "catalog.products": {"gb": 20},
+    "catalog.categories": {"gb": 4},
+    "raw.impressions": {"gb": 12000, "filtered_gb": 2400, "cluster_keys": ["shown_on"]}
+  }
+}
