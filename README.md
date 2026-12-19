@@ -2,6 +2,11 @@
 
 Ten pairs of SQL files exercise all 14 QueryTroll rules. Each pair isolates a review decision, shows the SQL change and gives a reproducible cost estimate. The runner parses SQL locally with synthetic metadata. It never connects to a warehouse or executes dbt.
 
+## Try it now
+
+- **Zero-upload browser linter:** Paste any Snowflake or BigQuery SQL locally at [querytroll.com/sql-cost-linter](https://querytroll.com/sql-cost-linter).
+- **Free MIT GitHub Action:** Gate pull requests automatically with [redpeak-software/querytroll-action](https://github.com/redpeak-software/querytroll-action) (`uses: redpeak-software/querytroll-action@v1`).
+
 ## Run all 20 files
 
 Use Python 3.10+ and a complete QueryTroll checkout at `../snowflake-cost-gate`, including its bundled parser and preview assets. Set `QUERYTROLL_DIR` if the checkout is elsewhere. From this directory run
