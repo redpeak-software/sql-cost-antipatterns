@@ -117,6 +117,15 @@ jobs:
 - **GitHub Marketplace Action:** [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action))
 - **Free Browser Linter:** [querytroll.com/sql-cost-linter](https://querytroll.com/sql-cost-linter)
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **IDE Extension (Open VSX — VS Code / Cursor / Windsurf):** [QueryTroll SQL Cost Linter](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter)
+- **Python CLI & MCP Server (PyPI):** `pip install querytroll` ([pypi.org/project/querytroll](https://pypi.org/project/querytroll/))
+- **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`$15–$39` instant download)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
-[MIT License](LICENSE) · © 2026 QueryTroll
+## License, Non-Affiliation & AS-IS Disclaimer
+
+[MIT License](LICENSE) · © 2026 Red Peak Software LLC (Wyoming, USA).
+
+**Independent Publisher & Non-Affiliation:** QueryTroll is independent software published by Red Peak Software LLC and is not affiliated with, endorsed by, or sponsored by Snowflake Inc., Google LLC (Google Cloud / BigQuery), dbt Labs, Inc., GitHub, Inc., or Apify Technologies s.r.o.
+
+**AS-IS Notice:** Benchmark queries and cost projections are illustrative synthetic fixtures provided **AS IS** without warranty of any kind. Support: `support@querytroll.com`.
