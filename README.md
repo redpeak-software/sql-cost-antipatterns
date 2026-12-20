@@ -5,7 +5,9 @@ Ten pairs of SQL files exercise all 14 QueryTroll rules. Each pair isolates a re
 ## Try it now
 
 - **Zero-upload browser linter:** Paste any Snowflake or BigQuery SQL locally at [querytroll.com/sql-cost-linter](https://querytroll.com/sql-cost-linter).
-- **Free MIT GitHub Action:** Gate pull requests automatically with [redpeak-software/querytroll-action](https://github.com/redpeak-software/querytroll-action) (`uses: redpeak-software/querytroll-action@v1`).
+- **Free MIT GitHub Marketplace Action:** Gate pull requests automatically with [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([`redpeak-software/querytroll-action`](https://github.com/redpeak-software/querytroll-action), `uses: redpeak-software/querytroll-action@v1`).
+- **Hosted API / MCP Tool (`$0.05/audit`):** Run pay-per-audit checks via [Snowflake SQL Cost Auditor on Apify Store](https://apify.com/redpeaksoftware/redpeak-sql-cost-auditor).
+- **Coding Agent Skills:** Install with `npx skills add redpeak-software/skills`.
 
 ## Run all 20 files
 
@@ -105,5 +107,16 @@ jobs:
           output: ${{ runner.temp }}/querytroll-${{ github.run_id }}-${{ github.run_attempt }}
           mode: advisory
 ```
+
+## Hosted API / Paid MCP Tool (Pay-Per-Audit)
+
+- **[Snowflake SQL Cost Auditor on Apify Store](https://apify.com/redpeaksoftware/redpeak-sql-cost-auditor)** — `$0.05/audit` pay-per-audit hosted REST API and MCP tool for automated SQL cost reviews without local setup.
+
+## Related Tools & Skills
+
+- **GitHub Marketplace Action:** [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action))
+- **Free Browser Linter:** [querytroll.com/sql-cost-linter](https://querytroll.com/sql-cost-linter)
+- **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
 [MIT License](LICENSE) · © 2026 QueryTroll
