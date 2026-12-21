@@ -4,8 +4,10 @@ Ten pairs of SQL files exercise all 14 QueryTroll rules. Each pair isolates a re
 
 ## Try it now
 
+- **QueryTroll Founding Team (`$199/mo` or `$1,990/yr` — Live Now via Paddle):** Enforce monthly USD budget caps and block costly Snowflake/BigQuery/dbt pull requests automatically at **[querytroll.com/pricing](https://querytroll.com/pricing)**.
 - **Zero-upload browser linter:** Paste any Snowflake or BigQuery SQL locally at [querytroll.com/sql-cost-linter](https://querytroll.com/sql-cost-linter).
 - **Free MIT GitHub Marketplace Action:** Gate pull requests automatically with [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([`redpeak-software/querytroll-action`](https://github.com/redpeak-software/querytroll-action), `uses: redpeak-software/querytroll-action@v1`).
+- **Free MIT Go Fast-CLI & CatBoost ML Predictor:** Scan `14,054` SQL models/sec with [`querytroll-go`](https://github.com/redpeak-software/querytroll-go) and forecast P50/P90 costs offline with [`querytroll-ml`](https://github.com/redpeak-software/querytroll-ml) (`pip install querytroll-ml`).
 - **Hosted API / MCP Tool (`$0.05/audit`):** Run pay-per-audit checks via [Snowflake SQL Cost Auditor on Apify Store](https://apify.com/redpeaksoftware/redpeak-sql-cost-auditor).
 - **Coding Agent Skills:** Install with `npx skills add redpeak-software/skills`.
 
